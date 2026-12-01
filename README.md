@@ -26,7 +26,7 @@ React · React Native · Expo · Tailwind CSS · Streamlit
 
 **Data Science & Machine Learning**
 
-Pandas · NumPy · Scikit-learn · NLTK · Plotly · YFinance
+Pandas · NumPy · Scikit-learn · Plotly · YFinance
 
 **Tools & Frameworks**
 
