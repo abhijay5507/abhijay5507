@@ -1,66 +1,75 @@
-# 👋 Hi, I'm Abhijay Lilariya
+# Hi, I'm Abhijay Lilariya 👋
 
-🎓  Undergraduate student at IIT Jodhpur  
-Data Science Enthusiast| 💻 Exploring AI | 🧠 Deep Learning 
+🎓 Undergraduate Student at **IIT Jodhpur**
 
-I enjoy building models and understanding systems deeply —  
-from rendering pipelines to architecture and logic.
+I'm interested in building practical software systems, exploring AI/ML, and working with data-driven applications. I enjoy understanding how things work under the hood and turning ideas into functional projects.
+
+- 🔭 Working on backend systems, AI/ML and data analytics projects.
+- 🧠 Exploring machine learning and LLM-powered applications.
+- 💻 Interested in software engineering, system design, and open-source development.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+Python · C · C++ · C# · JavaScript · TypeScript
+
+**Backend & Databases**
+
+FastAPI · SQLAlchemy · PostgreSQL · Supabase · Redis · Celery
+
+**Frontend & Mobile**
+
+React · React Native · Expo · Tailwind CSS · Streamlit
+
+**Data Science & Machine Learning**
+
+Pandas · NumPy · Scikit-learn · NLTK · Plotly · YFinance
+
+**Tools & Frameworks**
+
+Git · GitHub · Docker · Alembic · Pytest · Unity · SFML
 
 ---
 
 ## 🚀 Featured Projects
 
-### 👾 Pacman IOI 
+### [RevenueGuard](https://github.com/abhijay5507/Revenue_Guard)
+A transaction monitoring and anomaly detection system designed to identify suspicious payment activity and generate risk-based alerts.
 
-A team-based Pacman-style game built from scratch using **C++ and SFML 3.0**.
+**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Celery · Redis · Docker
 
-As a **contributor**, I am responsible for:
+### [PANE – Predictive Analytics Engine](https://github.com/abhijay5507/PANE)
+A machine learning application that combines financial market data, public interest metrics, and news sentiment to generate predictive insights.
 
-- Designing the game arena
-- Adding xp orbs and score system to the game
-- Adding Ghosts to the game
+**Tech:** Python · Streamlit · Scikit-learn · Pandas · NumPy · NLTK · Plotly
 
-This project focuses heavily on writing clean, modular C++ code and understanding real-time rendering fundamentals.
+### [Everything At One Place (EAOP)](https://github.com/abhijay5507/Everything_At_One_Place-EAOP-)
+A campus companion application bringing academic resources, campus information, schedules, and student utilities together.
 
-**Tech Used:** C++ | SFML 3.0 | Git  
+**Tech:** TypeScript · React Native · Expo · FastAPI · Supabase
 
----
+### [AI README Generator](https://github.com/abhijay5507/AutoREADMEgen)
+A web application that uses generative AI to help developers create structured and professional GitHub README files.
 
-### 🕯️ Last Light (Team Project – Unity)
+**Tech:** JavaScript · React · Vite · Tailwind CSS · Google Generative AI
 
-A collaborative atmospheric game built in **Unity (C#)** focused on immersive gameplay and environmental storytelling.
+### [PacmanIOI](https://github.com/abhijay5507/PacmanIOI)
+A collaborative Pacman-style game project, involving game mechanics, arena design, scoring, and interactive elements.
 
-I contributed as the following things:
- 
-- Assisted in medium-level architecture decisions  
-- Developed environmental interactions
-- Assisted in providing Assets
-
-This project strengthened my understanding of structured Unity workflows, collaborative development, and balancing technical systems with creative design.
-
-**Tech Used:** Unity | C# | Git  
+**Tech:** C++ · SFML 3.0
 
 ---
 
-## 🧪 Tech Stack
+## 🎯 Areas of Interest
 
-### 💻 Languages
-- C  
-- C++  
-- C#
-- Python
-
-### 🛠️ Tools
-- Unity  
-- SFML  
-- Git  
-- SolidWorks  
+- Artificial Intelligence & Machine Learning
+- Backend Development & System Design
+- LLM Applications and Retrieval-Augmented Generation (RAG)
+- Open-Source Software Development
 
 ---
 
-## 🎯 Technical Interests
-
-- Deeplearning
-- AI/ML
-- RAG based projects
-
+*Always learning, building, and exploring something new.* 🚀
