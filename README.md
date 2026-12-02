@@ -18,7 +18,7 @@ Python · C · C++ · C# · JavaScript · TypeScript
 
 **Backend & Databases**
 
-FastAPI · SQLAlchemy · PostgreSQL · Supabase · Redis · Celery
+FastAPI · SQL · PostgreSQL · Redis · Celery
 
 **Frontend & Mobile**
 
@@ -49,7 +49,7 @@ A machine learning application that combines financial market data, public inter
 ### [Everything At One Place (EAOP)](https://github.com/abhijay5507/Everything_At_One_Place-EAOP-)
 A campus companion application bringing academic resources, campus information, schedules, and student utilities together.
 
-**Tech:** TypeScript · React Native · Expo · FastAPI · Supabase
+**Tech:** TypeScript · React Native · Expo · FastAPI 
 
 ### [AI README Generator](https://github.com/abhijay5507/AutoREADMEgen)
 A web application that uses generative AI to help developers create structured and professional GitHub README files.
